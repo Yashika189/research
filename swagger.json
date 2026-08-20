@@ -1,0 +1,52 @@
+{
+  "openapi": "3.0.0",
+  "paths": {
+    "/admin/api/v1": {
+      "get": {
+        "operationId": "AppController_getHello",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "App"
+        ]
+      }
+    }
+  },
+  "info": {
+    "title": "Clearlink Admin APIs",
+    "description": "APIs Documentation for Clearlink Admin App.",
+    "version": "1.0",
+    "contact": {}
+  },
+  "tags": [
+    {
+      "name": "Clearlink_App_Admin_APIs",
+      "description": "APIs for Admin."
+    }
+  ],
+  "servers": [],
+  "components": {
+    "securitySchemes": {
+      "basic": {
+        "type": "http",
+        "scheme": "basic",
+        "description": "Basic authentication for API documentation access",
+        "name": "Authorization",
+        "in": "header"
+      },
+      "bearer": {
+        "scheme": "bearer",
+        "bearerFormat": "JWT",
+        "type": "http",
+        "description": "Bearer token for authentication",
+        "name": "Authorization",
+        "in": "header"
+      }
+    },
+    "schemas": {}
+  }
+}
