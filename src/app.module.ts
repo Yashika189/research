@@ -10,6 +10,8 @@ import { DataBaseModule } from "./database";
 import { AllExceptionsFilter } from "./middlewares/filters/exceptions.filter";
 import { SimpleResponseInterceptor } from "./middlewares/interceptors/response.interceptor";
 import { EncryptionModule } from "./providers/encryption";
+import { ExpensesModule } from "./modules/expenses/expenses.module";
+import { CategoriesModule } from "./modules/categories/categories.module";
 
 @Module({
   imports: [
@@ -27,6 +29,8 @@ import { EncryptionModule } from "./providers/encryption";
     }),
     DataBaseModule,
     EncryptionModule,
+    ExpensesModule,
+    CategoriesModule,
   ],
   controllers: [AppController],
   providers: [
